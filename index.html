@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark" data-lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Gerard – Developer profesional. Diseño y desarrollo web de alto nivel para negocios modernos. Contrata ahora." />
+  <meta name="keywords" content="desarrollador web, freelance, diseño web, frontend, backend, Gerard developer" />
+  <meta name="author" content="Gerard" />
+  <meta property="og:title" content="Gerard – Developer" />
+  <meta property="og:description" content="Landing page profesional de portafolio. Diseño y desarrollo web premium." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://gerarddev.com/" />
+  <meta property="og:image" content="https://gerarddev.com/img/og-cover.jpg" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💙</text></svg>" />
+  <title>Gerard – Developer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="../css/index.css">
+</head>
+<body>
+
+  <!-- ══════════════════════ PARTICLES ══════════════════════ -->
+  <canvas id="particles-canvas" aria-hidden="true"></canvas>
+
+  <!-- ══════════════════════ LOADER ══════════════════════ -->
+  <div id="loader" role="status" aria-label="Cargando">
+    <div class="loader-inner">
+      <div class="loader-logo">
+        <span class="loader-g">G</span>
+        <div class="loader-rings">
+          <div class="loader-ring r1"></div>
+          <div class="loader-ring r2"></div>
+          <div class="loader-ring r3"></div>
+        </div>
+      </div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+      <span class="loader-text">Cargando experiencia...</span>
+    </div>
+  </div>
+
+  <!-- ══════════════════════ CURSOR ══════════════════════ -->
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring">
+    <div class="cursor-inner"></div>
+  </div>
+
+  <!-- ══════════════════════ NAVBAR ══════════════════════ -->
+  <nav id="navbar" role="navigation" aria-label="Navegación principal">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo" aria-label="Inicio">
+        <span class="logo-g">Dev</span><span class="logo-dot">.</span><span class="logo-g">Gerard</span>
+      </a>
+
+      <ul class="nav-links" role="list">
+        <li><a href="#about" data-i18n="nav.about">Sobre mí</a></li>
+        <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
+        <li><a href="#projects" data-i18n="nav.projects">Proyectos</a></li>
+        <li><a href="#services" data-i18n="nav.services">Servicios</a></li>
+        <li><a href="#contact" data-i18n="nav.contact">Contacto</a></li>
+      </ul>
+
+      <div class="nav-controls">
+        <div class="nav-clock" id="navClock" aria-live="polite"></div>
+
+        <button class="lang-toggle" id="langToggle" aria-label="Cambiar idioma">
+          <span class="lang-flag" id="langFlag">🇪🇸</span>
+          <span class="lang-label" id="langLabel">ES</span>
+        </button>
+
+        <button class="theme-toggle" id="themeToggle" aria-label="Cambiar tema">
+          <span class="theme-icon" id="themeIcon">🌙</span>
+        </button>
+
+        <button class="hamburger" id="hamburger" aria-label="Menú" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu" role="navigation" aria-hidden="true" aria-label="Menú móvil">
+      <ul>
+        <li><a href="#about"    data-i18n="nav.about"    class="mobile-link">Sobre mí</a></li>
+        <li><a href="#skills"   data-i18n="nav.skills"   class="mobile-link">Skills</a></li>
+        <li><a href="#projects" data-i18n="nav.projects" class="mobile-link">Proyectos</a></li>
+        <li><a href="#services" data-i18n="nav.services" class="mobile-link">Servicios</a></li>
+        <li><a href="#contact"  data-i18n="nav.contact"  class="mobile-link">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ══════════════════════ HERO ══════════════════════ -->
+  <section id="hero" aria-labelledby="hero-heading">
+    <div class="orbs" aria-hidden="true">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+      <div class="orb orb-4"></div>
+    </div>
+    <div class="hero-grid" aria-hidden="true"></div>
+    <div class="hero-noise" aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge reveal-fade">
+        <span class="badge-dot"></span>
+        <span data-i18n="hero.available">Disponible Para Proyectos</span>
+        <span class="badge-pulse-ring"></span>
+      </div>
+
+      <h1 id="hero-heading" class="hero-name reveal-up">
+        <span class="name-hi" data-i18n="hero.hi">Hola, Soy</span>
+        <span class="name-main">Gerard</span>
+        <span class="name-underline" aria-hidden="true"></span>
+      </h1>
+
+      <div class="hero-role reveal-up" style="--delay:0.1s">
+        <span class="role-prefix" data-i18n="hero.rolePrefix">Full-Stack</span>
+        <span class="role-animated" id="roleAnimated">Developer</span>
+      </div>
+
+      <p class="hero-desc reveal-up" style="--delay:0.2s" data-i18n="hero.desc">
+        Construyo Experiencias Digitales De Alto Impacto. Webs Que Convierten Visitas En Clientes, Con Código Limpio Y Diseño Que Impresiona.
+      </p>
+
+      <div class="hero-actions reveal-up" style="--delay:0.3s">
+        <a href="#request" class="btn btn-primary">
+          <span class="btn-bg"></span>
+          <i class="fas fa-rocket"></i>
+          <span data-i18n="hero.cta1">Contratar Ahora</span>
+        </a>
+        <a href="#contact" class="btn btn-ghost">
+          <i class="fas fa-paper-plane"></i>
+          <span data-i18n="hero.cta2">Contactar</span>
+        </a>
+      </div>
+
+      <div class="hero-stats reveal-up" style="--delay:0.4s">
+        <div class="stat">
+          <span class="stat-num" data-count="50">0</span><span class="stat-plus">+</span>
+          <span class="stat-label" data-i18n="hero.stat1">Proyectos</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-count="3">0</span><span class="stat-plus">+</span>
+          <span class="stat-label" data-i18n="hero.stat2">Años De Exp.</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-count="100">0</span><span class="stat-plus">%</span>
+          <span class="stat-label" data-i18n="hero.stat3">Satisfacción</span>
+        </div>
+      </div>
+
+      <!-- Tech stack floating pills -->
+      <div class="hero-tech reveal-up" style="--delay:0.5s" aria-hidden="true">
+        <span class="tech-pill"><i class="fab fa-react"></i> React</span>
+        <span class="tech-pill"><i class="fab fa-node-js"></i> Node.js</span>
+        <span class="tech-pill"><i class="fab fa-js"></i> JavaScript</span>
+        <span class="tech-pill"><i class="fas fa-database"></i> MongoDB</span>
+        <span class="tech-pill"><i class="fab fa-figma"></i> Figma</span>
+      </div>
+    </div>
+
+    <div class="scroll-hint" aria-hidden="true">
+      <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+      <span data-i18n="hero.scroll">Scroll</span>
+    </div>
+
+    <!-- Floating code decorations -->
+    <div class="hero-code-deco deco-1" aria-hidden="true">&lt;Gerard /&gt;</div>
+    <div class="hero-code-deco deco-2" aria-hidden="true">{ dev: true }</div>
+    <div class="hero-code-deco deco-3" aria-hidden="true">npm start</div>
+  </section>
+
+  <!-- ══════════════════════ ABOUT ══════════════════════ -->
+  <section id="about" aria-labelledby="about-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag reveal-fade" data-i18n="about.tag">Sobre mí</span>
+        <h2 id="about-heading" class="section-title reveal-up" data-i18n="about.title">Quién Está Detrás Del Código</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-photo reveal-left">
+          <div class="photo-frame">
+            <div class="photo-placeholder">
+              <img class="photo-hint"
+                src="https://i.pinimg.com/736x/74/2a/78/742a78ee7161dabdae6d0aef80ada6cf.jpg"
+                alt="Foto de perfil de Gerard, desarrollador web full-stack" />
+              <div class="photo-scan" aria-hidden="true"></div>
+            </div>
+            <div class="photo-glow"></div>
+            <div class="photo-corner c-tl" aria-hidden="true"></div>
+            <div class="photo-corner c-tr" aria-hidden="true"></div>
+            <div class="photo-corner c-bl" aria-hidden="true"></div>
+            <div class="photo-corner c-br" aria-hidden="true"></div>
+            <div class="photo-badge photo-badge-1">
+              <i class="fas fa-code"></i>
+              <span>Dev</span>
+            </div>
+            <div class="photo-badge photo-badge-2">
+              <i class="fas fa-rocket"></i>
+              <span data-i18n="about.badgeLaunch">Launch</span>
+            </div>
+            <div class="photo-badge photo-badge-3">
+              <i class="fas fa-star"></i>
+              <span>Pro</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-text reveal-right">
+          <h3 data-i18n="about.subtitle">Apasionado Por Crear Cosas Que Importan</h3>
+          <p data-i18n="about.p1">Soy Gerard, Desarrollador Web Con Más De 3 Años Construyendo Productos Digitales Que Conectan Marcas Con Personas. Me Especializo En Crear Interfaces Rápidas, Elegantes Y Funcionales.</p>
+          <p data-i18n="about.p2">Mi Enfoque Combina Diseño UX Intuitivo Con Código Robusto Y Escalable. No Solo Entrego Webs — Entrego Herramientas Que Hacen Crecer Tu Negocio.</p>
+
+          <!-- Experience timeline -->
+          <div class="about-timeline">
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-year">2024 – Hoy</span>
+                <span class="timeline-role">Full-Stack Developer Freelance</span>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-year">2022 – 2024</span>
+                <span class="timeline-role">Frontend Developer</span>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-year">2021 – 2022</span>
+                <span class="timeline-role">UI/UX Designer</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-pills">
+            <span class="pill"><i class="fab fa-html5"></i> HTML / CSS</span>
+            <span class="pill"><i class="fab fa-js"></i> JavaScript</span>
+            <span class="pill"><i class="fab fa-react"></i> React</span>
+            <span class="pill"><i class="fab fa-node-js"></i> Node.js</span>
+            <span class="pill"><i class="fas fa-paint-brush"></i> UI/UX</span>
+            <span class="pill"><i class="fas fa-search"></i> SEO</span>
+          </div>
+          <a href="#request" class="btn btn-primary" style="margin-top:2rem;">
+            <span class="btn-bg"></span>
+            <span data-i18n="about.cta">Ver Mis Servicios</span>
+            <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════ SKILLS ══════════════════════ -->
+  <section id="skills" aria-labelledby="skills-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag reveal-fade" data-i18n="skills.tag">Habilidades</span>
+        <h2 id="skills-heading" class="section-title reveal-up" data-i18n="skills.title">Mi Stack Tecnológico</h2>
+        <p class="section-sub reveal-up" data-i18n="skills.sub">Herramientas Con Las Que Construyo Productos De Alto Nivel</p>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-card reveal-up" style="--delay:0s" data-level="95">
+          <div class="skill-icon-wrap"><div class="skill-icon"><i class="fab fa-html5"></i></div></div>
+          <h4>HTML5</h4>
+          <p data-i18n="skill.html">Estructura Semántica, Accesible Y Optimizada Para SEO.</p>
+          <div class="skill-bar"><div class="skill-bar-fill" style="--level:95%"></div></div>
+          <span class="skill-level">95%</span>
+          <div class="skill-glow"></div>
+        </div>
+        <div class="skill-card reveal-up" style="--delay:0.05s" data-level="90">
+          <div class="skill-icon-wrap"><div class="skill-icon"><i class="fab fa-css3-alt"></i></div></div>
+          <h4>CSS3 / SASS</h4>
+          <p data-i18n="skill.css">Estilos Modernos, Animaciones Fluidas Y Diseño Responsive.</p>
+          <div class="skill-bar"><div class="skill-bar-fill" style="--level:90%"></div></div>
+          <span class="skill-level">90%</span>
+          <div class="skill-glow"></div>
+        </div>
+        <div class="skill-card reveal-up" style="--delay:0.1s" data-level="88">
+          <div class="skill-icon-wrap"><div class="skill-icon"><i class="fab fa-js"></i></div></div>
+          <h4>JavaScript</h4>
+          <p data-i18n="skill.js">Interactividad Avanzada, Lógica De Negocio Y UX Dinámica.</p>
+          <div class="skill-bar"><div class="skill-bar-fill" style="--level:88%"></div></div>
+          <span class="skill-level">88%</span>
+          <div class="skill-glow"></div>
+        </div>
+        <div class="skill-card reveal-up" style="--delay:0.15s" data-level="82">
+          <div class="skill-icon-wrap"><div class="skill-icon"><i class="fab fa-react"></i></div></div>
+          <h4>React</h4>
+          <p data-i18n="skill.react">SPAs Y Componentes Reutilizables Con Performance Optimizada.</p>
+          <div class="skill-bar"><div class="skill-bar-fill" style="--level:82%"></div></div>
+          <span class="skill-level">82%</span>
+          <div class="skill-glow"></div>
+        </div>
+        <div class="skill-card reveal-up" style="--delay:0.2s" data-level="78">
+          <div class="skill-icon-wrap"><div class="skill-icon"><i class="fab fa-node-js"></i></div></div>
+          <h4>Node.js</h4>
+          <p data-i18n="skill.node">APIs REST, Servidores Escalables Y Back-End Sólido.</p>
+          <div class="skill-bar"><div class="skill-bar-fill" style="--level:78%"></div></div>
+          <span class="skill-level">78%</span>
+          <div class="skill-glow"></div>
+        </div>
+        <div class="skill-card reveal-up" style="--delay:0.25s" data-level="75">
+          <div class="skill-icon-wrap"><div class="skill-icon"><i class="fas fa-database"></i></div></div>
+          <h4>MongoDB / SQL</h4>
+          <p data-i18n="skill.db">Gestión Eficiente De Datos Relacionales Y No Relacionales.</p>
+          <div class="skill-bar"><div class="skill-bar-fill" style="--level:75%"></div></div>
+          <span class="skill-level">75%</span>
+          <div class="skill-glow"></div>
+        </div>
+        <div class="skill-card reveal-up" style="--delay:0.3s" data-level="85">
+          <div class="skill-icon-wrap"><div class="skill-icon"><i class="fas fa-paint-brush"></i></div></div>
+          <h4>UI/UX Design</h4>
+          <p data-i18n="skill.ux">Diseño Centrado En El Usuario. Figma, Wireframes Y Prototipos.</p>
+          <div class="skill-bar"><div class="skill-bar-fill" style="--level:85%"></div></div>
+          <span class="skill-level">85%</span>
+          <div class="skill-glow"></div>
+        </div>
+        <div class="skill-card reveal-up" style="--delay:0.35s" data-level="80">
+          <div class="skill-icon-wrap"><div class="skill-icon"><i class="fas fa-search"></i></div></div>
+          <h4>SEO / Performance</h4>
+          <p data-i18n="skill.seo">Optimización Técnica Para Mejorar Posicionamiento Y Velocidad.</p>
+          <div class="skill-bar"><div class="skill-bar-fill" style="--level:80%"></div></div>
+          <span class="skill-level">80%</span>
+          <div class="skill-glow"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════ PROJECTS ══════════════════════ -->
+  <section id="projects" aria-labelledby="projects-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag reveal-fade" data-i18n="projects.tag">Proyectos</span>
+        <h2 id="projects-heading" class="section-title reveal-up" data-i18n="projects.title">Trabajo Reciente</h2>
+        <p class="section-sub reveal-up" data-i18n="projects.sub">Algunos De Los Proyectos Que He Construido</p>
+      </div>
+
+      <div class="projects-grid">
+        <div class="project-card reveal-up" style="--delay:0s">
+          <div class="project-img">
+            <div class="project-img-bg" style="--hue:220"></div>
+            <div class="project-img-icon"><i class="fas fa-store"></i></div>
+            <div class="project-overlay">
+              <a href="#request" class="btn btn-primary btn-sm">
+                <i class="fas fa-eye"></i>
+                <span data-i18n="projects.view">Ver Proyecto</span>
+              </a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="project-tag">React</span>
+              <span class="project-tag">Node.js</span>
+              <span class="project-tag">MongoDB</span>
+            </div>
+            <h3 data-i18n="projects.p1.title">E-Commerce Premium</h3>
+            <p data-i18n="projects.p1.desc">Tienda online completa con carrito, pagos y panel de gestión en tiempo real.</p>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up" style="--delay:0.1s">
+          <div class="project-img">
+            <div class="project-img-bg" style="--hue:190"></div>
+            <div class="project-img-icon"><i class="fas fa-chart-line"></i></div>
+            <div class="project-overlay">
+              <a href="#request" class="btn btn-primary btn-sm">
+                <i class="fas fa-eye"></i>
+                <span data-i18n="projects.view">Ver Proyecto</span>
+              </a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="project-tag">React</span>
+              <span class="project-tag">D3.js</span>
+              <span class="project-tag">Firebase</span>
+            </div>
+            <h3 data-i18n="projects.p2.title">Dashboard Analytics</h3>
+            <p data-i18n="projects.p2.desc">Panel de analytics con gráficos en tiempo real y reportes automatizados.</p>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up" style="--delay:0.2s">
+          <div class="project-img">
+            <div class="project-img-bg" style="--hue:260"></div>
+            <div class="project-img-icon"><i class="fas fa-globe"></i></div>
+            <div class="project-overlay">
+              <a href="#request" class="btn btn-primary btn-sm">
+                <i class="fas fa-eye"></i>
+                <span data-i18n="projects.view">Ver Proyecto</span>
+              </a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="project-tag">HTML/CSS</span>
+              <span class="project-tag">JavaScript</span>
+              <span class="project-tag">SEO</span>
+            </div>
+            <h3 data-i18n="projects.p3.title">Landing Page Corporativa</h3>
+            <p data-i18n="projects.p3.desc">Landing de alto impacto con animaciones avanzadas y conversión optimizada.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="projects-cta reveal-up">
+        <a href="#request" class="btn btn-ghost">
+          <i class="fas fa-folder-open"></i>
+          <span data-i18n="projects.more">Ver Todos Los Proyectos</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════ SERVICES ══════════════════════ -->
+  <section id="services" aria-labelledby="services-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag reveal-fade" data-i18n="services.tag">Servicios</span>
+        <h2 id="services-heading" class="section-title reveal-up" data-i18n="services.title">¿Qué Puedo Hacer Por Ti?</h2>
+        <p class="section-sub reveal-up" data-i18n="services.sub">Soluciones Digitales Adaptadas A Cada Necesidad Y Presupuesto</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card reveal-up featured" style="--delay:0s">
+          <div class="service-badge" data-i18n="services.popular">Más Popular</div>
+          <div class="service-icon-wrap"><div class="service-icon"><i class="fas fa-globe"></i></div></div>
+          <h3 data-i18n="services.web.title">Landing Page Premium</h3>
+          <p data-i18n="services.web.desc">Diseño Único, Animaciones, Formularios, SEO Básico Y Responsive. Lista Para Convertir Visitas En Clientes.</p>
+          <ul class="service-list">
+            <li><i class="fas fa-check"></i> <span data-i18n="services.web.f1">Diseño Personalizado</span></li>
+            <li><i class="fas fa-check"></i> <span data-i18n="services.web.f2">Mobile-First 100%</span></li>
+            <li><i class="fas fa-check"></i> <span data-i18n="services.web.f3">Optimizada Para SEO</span></li>
+            <li><i class="fas fa-check"></i> <span data-i18n="services.web.f4">Entrega En 7 Días</span></li>
+          </ul>
+          <a href="#request" class="btn btn-primary btn-full">
+            <span class="btn-bg"></span>
+            <span data-i18n="services.cta">Solicitar Servicio</span>
+            <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="service-card reveal-up" style="--delay:0.1s">
+          <div class="service-icon-wrap"><div class="service-icon"><i class="fas fa-store"></i></div></div>
+          <h3 data-i18n="services.ecom.title">Tienda Online</h3>
+          <p data-i18n="services.ecom.desc">E-Commerce Completo Con Carrito, Pagos Y Panel De Administración. Tu Negocio Disponible 24/7.</p>
+          <ul class="service-list">
+            <li><i class="fas fa-check"></i> <span data-i18n="services.ecom.f1">Carrito + Checkout</span></li>
+            <li><i class="fas fa-check"></i> <span data-i18n="services.ecom.f2">Panel De Gestión</span></li>
+            <li><i class="fas fa-check"></i> <span data-i18n="services.ecom.f3">Pasarela De Pago</span></li>
+            <li><i class="fas fa-check"></i> <span data-i18n="services.ecom.f4">Integración Con Stock</span></li>
+          </ul>
+          <a href="#request" class="btn btn-ghost btn-full">
+            <span data-i18n="services.cta">Solicitar Servicio</span>
+            <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="service-card reveal-up" style="--delay:0.2s">
+          <div class="service-icon-wrap"><div class="service-icon"><i class="fas fa-mobile-alt"></i></div></div>
+          <h3 data-i18n="services.app.title">Web App / Dashboard</h3>
+          <p data-i18n="services.app.desc">Aplicaciones Web Interactivas, Dashboards De Datos O Herramientas Internas Para Tu Equipo.</p>
+          <ul class="service-list">
+            <li><i class="fas fa-check"></i> <span data-i18n="services.app.f1">React / Node.js</span></li>
+            <li><i class="fas fa-check"></i> <span data-i18n="services.app.f2">Base De Datos</span></li>
+            <li><i class="fas fa-check"></i> <span data-i18n="services.app.f3">Autenticación</span></li>
+            <li><i class="fas fa-check"></i> <span data-i18n="services.app.f4">Dashboard En Tiempo Real</span></li>
+          </ul>
+          <a href="#request" class="btn btn-ghost btn-full">
+            <span data-i18n="services.cta">Solicitar Servicio</span>
+            <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════ REQUEST FORM ══════════════════════ -->
+  <section id="request" aria-labelledby="request-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag reveal-fade" data-i18n="request.tag">Solicitar Proyecto</span>
+        <h2 id="request-heading" class="section-title reveal-up" data-i18n="request.title">Empecemos A Trabajar</h2>
+        <p class="section-sub reveal-up" data-i18n="request.sub">Cuéntame Tu Idea Y Te Respondo En Menos De 24h</p>
+      </div>
+
+      <div class="form-wrapper reveal-up">
+        <form id="projectForm" action="https://formspree.io/f/mzdyeqvj" method="POST" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname" data-i18n="form.name">Nombre Completo</label>
+              <div class="input-wrap">
+                <i class="fas fa-user input-icon"></i>
+                <input type="text" id="fname" name="name" autocomplete="name"
+                       placeholder="Tu nombre" data-i18n-ph="form.namePh" required />
+              </div>
+              <span class="form-error" id="fnameErr" role="alert"></span>
+            </div>
+            <div class="form-group">
+              <label for="femail" data-i18n="form.email">Email</label>
+              <div class="input-wrap">
+                <i class="fas fa-envelope input-icon"></i>
+                <input type="email" id="femail" name="email" autocomplete="email"
+                       placeholder="tu@email.com" data-i18n-ph="form.emailPh" required />
+              </div>
+              <span class="form-error" id="femailErr" role="alert"></span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="ftype" data-i18n="form.type">Tipo De Proyecto</label>
+            <div class="input-wrap">
+              <i class="fas fa-code input-icon"></i>
+              <select id="ftype" name="type" required>
+                <option value="" data-i18n="form.typePh">Selecciona El Tipo</option>
+                <option value="landing"   data-i18n="form.t1">Landing Page</option>
+                <option value="ecommerce" data-i18n="form.t2">Tienda Online</option>
+                <option value="webapp"    data-i18n="form.t3">Web App / Dashboard</option>
+                <option value="redesign"  data-i18n="form.t4">Rediseño De Sitio</option>
+                <option value="other"     data-i18n="form.t5">Otro</option>
+              </select>
+            </div>
+            <span class="form-error" id="ftypeErr" role="alert"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="fdesc" data-i18n="form.desc">Describe Tu Proyecto</label>
+            <div class="input-wrap textarea-wrap">
+              <i class="fas fa-align-left input-icon"></i>
+              <textarea id="fdesc" name="description" rows="5"
+                        placeholder="Cuéntame qué necesitas, tus objetivos, referencias…"
+                        data-i18n-ph="form.descPh" required></textarea>
+            </div>
+            <span class="form-error" id="fdescErr" role="alert"></span>
+          </div>
+
+          <div class="form-group">
+            <label data-i18n="form.budget">Presupuesto Estimado</label>
+            <div class="budget-options" id="budgetOptions" role="radiogroup" aria-label="Presupuesto estimado">
+              <label class="budget-opt">
+                <input type="radio" name="budget" value="<500" />
+                <span><i class="fas fa-dollar-sign"></i> &lt; $500</span>
+              </label>
+              <label class="budget-opt">
+                <input type="radio" name="budget" value="500-1500" />
+                <span><i class="fas fa-dollar-sign"></i> $500 – $1.5k</span>
+              </label>
+              <label class="budget-opt">
+                <input type="radio" name="budget" value="1500-3000" />
+                <span><i class="fas fa-dollar-sign"></i> $1.5k – $3k</span>
+              </label>
+              <label class="budget-opt">
+                <input type="radio" name="budget" value=">3000" />
+                <span><i class="fas fa-dollar-sign"></i> + $3k</span>
+              </label>
+            </div>
+            <span class="form-error" id="fbudgetErr" role="alert"></span>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full btn-submit" id="submitBtn">
+            <span class="btn-bg"></span>
+            <span class="submit-text" data-i18n="form.submit">Enviar Solicitud 🚀</span>
+            <span class="submit-loading" style="display:none" aria-live="polite">
+              <i class="fas fa-spinner fa-spin"></i>
+              <span data-i18n="form.sending">Enviando…</span>
+            </span>
+          </button>
+        </form>
+
+        <div class="form-success" id="formSuccess" style="display:none" role="alert" aria-live="polite">
+          <div class="success-anim">
+            <div class="success-circle">
+              <i class="fas fa-check"></i>
+            </div>
+          </div>
+          <h3 data-i18n="form.successTitle">¡Solicitud Enviada!</h3>
+          <p data-i18n="form.successMsg">Gracias, Te Responderé En Menos De 24 Horas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════ CONTACT ══════════════════════ -->
+  <section id="contact" aria-labelledby="contact-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag reveal-fade" data-i18n="contact.tag">Contacto</span>
+        <h2 id="contact-heading" class="section-title reveal-up" data-i18n="contact.title">Hablemos Directamente</h2>
+        <p class="section-sub reveal-up" data-i18n="contact.sub">Elige Cómo Prefieres Contactarme</p>
+      </div>
+
+      <div class="contact-cards reveal-up">
+        <a href="https://t.me/bossffx" target="_blank" rel="noopener noreferrer"
+           class="contact-card telegram" aria-label="Contactar por Telegram">
+          <div class="contact-card-icon"><i class="fab fa-telegram"></i></div>
+          <div class="contact-card-info">
+            <h4>Telegram</h4>
+            <p data-i18n="contact.telegram">Respuesta Rápida Y Eficiente</p>
+          </div>
+          <div class="contact-card-arrow"><i class="fas fa-arrow-right"></i></div>
+          <div class="contact-card-glow"></div>
+        </a>
+
+        <a href="https://wa.me/573142718354?text=Hola%20Gerard%2C%20me%20interesa%20tu%20servicio%20de%20desarrollo%20web."
+           target="_blank" rel="noopener noreferrer"
+           class="contact-card whatsapp" aria-label="Contactar por WhatsApp">
+          <div class="contact-card-icon"><i class="fab fa-whatsapp"></i></div>
+          <div class="contact-card-info">
+            <h4>WhatsApp</h4>
+            <p data-i18n="contact.whatsapp">Soporte Y Consultas</p>
+          </div>
+          <div class="contact-card-arrow"><i class="fas fa-arrow-right"></i></div>
+          <div class="contact-card-glow"></div>
+        </a>
+
+        <a href="mailto:gt9362662@gmail.com"
+           class="contact-card email" aria-label="Contactar por Email">
+          <div class="contact-card-icon"><i class="fas fa-envelope"></i></div>
+          <div class="contact-card-info">
+            <h4>Email</h4>
+            <p data-i18n="contact.email">gt9362662@gmail.com</p>
+          </div>
+          <div class="contact-card-arrow"><i class="fas fa-arrow-right"></i></div>
+          <div class="contact-card-glow"></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════ FOOTER ══════════════════════ -->
+  <footer id="footer" role="contentinfo">
+    <div class="footer-orb" aria-hidden="true"></div>
+    <div class="footer-grid-lines" aria-hidden="true"></div>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#hero" class="nav-logo footer-logo">
+            <span class="logo-g">G</span><span class="logo-dot">.</span>
+          </a>
+          <p data-i18n="footer.desc">Construyo Experiencias Digitales Que Impulsan Negocios. Código Limpio, Diseño Premium.</p>
+          <div class="footer-socials">
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            <a href="https://twitter.com/" target="_blank" rel="noopener noreferrer" aria-label="Twitter / X"><i class="fab fa-x-twitter"></i></a>
+            <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <h5 data-i18n="footer.nav">Navegación</h5>
+          <ul>
+            <li><a href="#about"    data-i18n="nav.about">Sobre mí</a></li>
+            <li><a href="#skills"   data-i18n="nav.skills">Skills</a></li>
+            <li><a href="#projects" data-i18n="nav.projects">Proyectos</a></li>
+            <li><a href="#services" data-i18n="nav.services">Servicios</a></li>
+            <li><a href="#request"  data-i18n="footer.request">Solicitar Proyecto</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h5 data-i18n="footer.services">Servicios</h5>
+          <ul>
+            <li><a href="#request" data-i18n="footer.s1">Landing Page</a></li>
+            <li><a href="#request" data-i18n="footer.s2">Tienda Online</a></li>
+            <li><a href="#request" data-i18n="footer.s3">Web App</a></li>
+            <li><a href="#request" data-i18n="footer.s4">Rediseño</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="year"></span> Gerard. <span data-i18n="footer.rights">Todos Los Derechos Reservados.</span></p>
+        <p class="footer-made" data-i18n="footer.made">Diseñado Y Desarrollado Por Dev Gerard</p>
+      </div>
+    </div>
+  </footer>
+
+  <button id="scrollTop" class="scroll-top" aria-label="Volver arriba">
+    <i class="fas fa-chevron-up"></i>
+    <span class="scroll-top-ring"></span>
+  </button>
+
+  <script src="../js/index.js"></script>
+</body>
+</html>
